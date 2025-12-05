@@ -1,0 +1,14 @@
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\bin\Debug\net8.0\Studentebi.exe
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\bin\Debug\net8.0\Studentebi.deps.json
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\bin\Debug\net8.0\Studentebi.runtimeconfig.json
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\bin\Debug\net8.0\Studentebi.dll
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\bin\Debug\net8.0\Studentebi.pdb
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\obj\Debug\net8.0\Studentebi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\obj\Debug\net8.0\Studentebi.AssemblyInfoInputs.cache
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\obj\Debug\net8.0\Studentebi.AssemblyInfo.cs
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\obj\Debug\net8.0\Studentebi.csproj.CoreCompileInputs.cache
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\obj\Debug\net8.0\Studentebi.dll
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\obj\Debug\net8.0\refint\Studentebi.dll
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\obj\Debug\net8.0\Studentebi.pdb
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\obj\Debug\net8.0\Studentebi.genruntimeconfig.cache
+C:\Users\Beso\Desktop\Safinaloebi\Studentebi\Studentebi\obj\Debug\net8.0\ref\Studentebi.dll
